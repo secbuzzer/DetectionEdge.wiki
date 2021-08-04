@@ -5,7 +5,7 @@
 
 ## 系統功能架構：
 本系統主要包括以下二大角色：包含端點單位(Edge)、雲端戰情室(Cloud)，架構圖如下。
-![ESM 架構圖](https://github.com/etiennechu/images/blob/master/ESM01.emf)
+![ESM 架構圖](https://github.com/etiennechu/images/blob/master/ESMStrcture.png)
 
 ## 端點單位(ESM Edge端):
 1. 即受監控端，將於此處建置輕量化資安監控系統之Sensor，提供網路型入侵偵測、日誌收容之服務。
