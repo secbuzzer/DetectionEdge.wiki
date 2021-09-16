@@ -30,5 +30,4 @@ Rasberry PI 4 model B 規格
 |1.    |CPU	|BCM2711B0 64位元 4核心 1.5GHz|
 |2.    |Memory	|8GB LPDDR4 SDRAM|
 |3.    |Disk	|64GB|
-|4.    |網路卡	|Gigabit Ethernet(外網傳輸接收資料)
-                 Pipe USB 3.0(流量導入接收)|
+|4.    |網路卡	|1.Gigabit Ethernet(外網傳輸接收資料)<br>2.Pipe USB 3.0(流量導入接收)|
