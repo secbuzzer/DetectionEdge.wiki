@@ -1,6 +1,6 @@
-# 系統軟硬體規格
+# ESM edge 系統硬體規格
 
-## 硬體規格建議：
+## 標準版本主機硬體規格建議：
 
 ### 最低標準硬體配置規格(HPE ProLiant DL380 Gen9系列，含以上同級機種)
 	
@@ -22,3 +22,12 @@ DELL PowerEdge R740 Server 系列 (或含以上同級機種)
 |3.    |Disk	|4TB 7.2K RPM SATA 6Gbps 512n 3.5in Hot-plug Hard Drive * 4 (視需求調整)(16T) - 以一個Volume 為佳|
 |4.    |網路卡	|若需進行流量監控，則至少需要二個網路連線埠 (若網卡為單孔則需提供二張網卡，若為多孔則至少需要二個埠)|
 
+## 輕便版本主機硬體規格說明(樹梅派)
+
+Rasberry PI 4 model B 規格
+|項次.  |品項	|規格|
+|------|--------|---|
+|1.    |CPU	|BCM2711B0 64位元 4核心 1.5GHz|
+|2.    |Memory	|8GB LPDDR4 SDRAM|
+|3.    |Disk	|64GB|
+|4.    |網路卡	|Gigabit Ethernet(外網傳輸接收資料),Pipe USB 3.0(流量導入接收)|
