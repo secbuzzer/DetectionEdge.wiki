@@ -2,7 +2,7 @@
 ## 注意事項
 1. 需先完成 [**SecBuzzerESM**](https://esm.secbuzzer.co/) 平台註冊，並記錄下平台上顯示的 **API_KEY** 以及 **單位代碼**。
 2. 由於SecBuzzerESM是以非侵入是的監控網路上的行為，因此需確認預部署場域環境之網通設備是否擁有Port Mirroring功能，可透過該設備的負責廠商詢問或至網路上用設備型號查詢使用手冊。
-3. 如對於部署架構或其它的技術問題可聯絡SecBuzzerESM技術人員。
+3. 如對於部署架構或其它的技術問題可聯絡SecBuzzerESM技術人員(聯絡信箱:etiennechu@iii.org.tw)。
 
 ## ESM Edge Lite 
 _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
@@ -21,9 +21,13 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 6. Gigabit Ethernet數量1
 
 ## 安裝操作說明
-### 步驟一、將USB 3.0 Gigabit Ethernet Adapter插入樹梅派主機USB3.0插孔
+### 步驟一
+- 將USB 3.0 Gigabit Ethernet Adapter插入樹梅派主機USB3.0插孔
 ![pi_install3](https://github.com/etiennechu/images/blob/master/pi_install3.png)
-### 步驟二、將Port Mirroring接入USB 3.0 Gigabit Ethernet Adapter，一般網路連線SecBuzzer插樹梅派主機Gigabit Ethernet
+### 步驟二
+- USB 3.0 Gigabit Ethernet Adapter -> 收Mirror流量網卡
+- 樹梅派主機Gigabit Ethernet -> 網路連線網卡
+- 如下圖，將Port mirror網路線(黑線)接至收Mirror流量網卡;另一條(藍線)為傳輸資料至雲端插入網路連線網卡端口。
 ![pi_install4](https://github.com/etiennechu/images/blob/master/pi_install4.png)
 ### 步驟三、插上樹梅派主機電源，主機會紅燈閃爍
 ![pi_install5](https://github.com/etiennechu/images/blob/master/pi_install5.png)
@@ -31,3 +35,4 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 ![pi_install6](https://github.com/etiennechu/images/blob/master/pi_install6.png)
 ![pi_install7](https://github.com/etiennechu/images/blob/master/pi_install7.png)
 ### 步驟五、確認上訴步驟運行完畢等待約5分鐘，聯絡SecBuzzerESM技術人員同步更新資料，並登入 [**SecbuzzerESM**](https://esm.secbuzzer.co/) 平台，查看主機監控是否有收到資料
+
