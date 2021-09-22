@@ -2,7 +2,7 @@
 ## 注意事項
 1. 需先完成 [**SecBuzzerESM**](https://esm.secbuzzer.co/) 平台註冊，並記錄下平台上顯示的 **API_KEY** 以及 **單位代碼**。
 2. 由於SecBuzzerESM是以非侵入是的監控網路上的行為，因此需確認預部署場域環境之網通設備是否擁有Port Mirroring功能，可透過該設備的負責廠商詢問或至網路上用設備型號查詢使用手冊。
-3. 如對於部署架構或其它的技術問題可聯絡SecBuzzerESM技術人員(聯絡信箱:etiennechu@iii.org.tw)。
+3. 如對有問題可聯絡SecBuzzer團隊(聯絡信箱:nancylu@iii.org.tw、vickylai@iii.org.tw)。
 
 ## ESM Edge Lite 
 _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
