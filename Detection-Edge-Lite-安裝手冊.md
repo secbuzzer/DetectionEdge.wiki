@@ -17,7 +17,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 ![pi_install2](https://github.com/etiennechu/images/blob/master/pi_install2.png)
 |編號|品名|數量|備註說明|
 |----|---|---|-------|
-|1|USB Type-C 電源插孔(無數據傳輸) 數量1
+|1|USB Type-C 電源插孔|1|無數據傳輸|
 |2|Micro HDMI插孔|2||
 |3|3.5mm 音源孔|1||
 |4|USB2.0 插孔|2||
