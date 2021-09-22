@@ -7,9 +7,11 @@
 ## Detection Edge Lite套件說明
 _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 ![pi_install1](https://github.com/etiennechu/images/blob/master/pi_install1.png)
-1. Detection Edge Lite主機 1台 (主機的詳細規格可參照[Edge硬體規格建議](https://github.com/secbuzzer/DetectionEdge/wiki/Edge%E7%A1%AC%E9%AB%94%E8%A6%8F%E6%A0%BC%E5%BB%BA%E8%AD%B0)中之輕量化版本)
-2. USB 3.0 Gigabit Ethernet Adapter 1個
-3. USB Type-C充電器 15.3W 1個
+|編號|品名|數量|備註說明|
+|----|---|---|-------|
+|1|Detection Edge Lite主機|1| 詳細規格可參照[Edge硬體規格建議](https://github.com/secbuzzer/DetectionEdge/wiki/Edge%E7%A1%AC%E9%AB%94%E8%A6%8F%E6%A0%BC%E5%BB%BA%E8%AD%B0)中之輕量化版本)|
+|2|USB 3.0 Gigabit Ethernet Adapter| 1||
+|3|USB Type-C充電器 15.3W|1||
 
 ## ESM edge Lite 主機說明
 ![pi_install2](https://github.com/etiennechu/images/blob/master/pi_install2.png)
