@@ -44,5 +44,5 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 ![pi_install10](https://github.com/etiennechu/images/blob/master/pi_install10.png)
 ### 步驟五、平台確認主機資訊
 確認上訴步驟運行完畢等待約5分鐘，並登入 [**SecbuzzerESM**](https://esm.secbuzzer.co/) 平台，查看主機監控是否有收到資料
-![pi_install8](https://github.com/etiennechu/images/blob/master/pi_install8.png)
+![pi_install12](https://github.com/etiennechu/images/blob/master/pi_install12.png)
 
