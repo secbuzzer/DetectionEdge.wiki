@@ -38,7 +38,9 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 ![pi_install5](https://github.com/etiennechu/images/blob/master/pi_install5.png)
 ### 步驟四、主機狀態檢查
 檢查樹梅派主機Gigabit Ethernet及USB 3.0 Gigabit Ethernet Adapter是否有綠燈閃爍(若有表示已經連通)
+- 樹梅派主機Gigabit Ethernet
 ![pi_install6](https://github.com/etiennechu/images/blob/master/pi_install6.png)
+- USB 3.0 Gigabit Ethernet Adapter
 ![pi_install7](https://github.com/etiennechu/images/blob/master/pi_install7.png)
 ### 步驟五、平台確認主機資訊
 確認上訴步驟運行完畢等待約5分鐘，並登入 [**SecbuzzerESM**](https://esm.secbuzzer.co/) 平台，查看主機監控是否有收到資料
