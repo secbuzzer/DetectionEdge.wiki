@@ -32,7 +32,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 - USB 3.0 Gigabit Ethernet Adapter -> 收Mirror流量網卡
 - 樹梅派主機Gigabit Ethernet -> 網路連線網卡
 - 如下圖，將Port mirror網路線(黑線)接至收Mirror流量網卡;另一條(藍線)為傳輸資料至雲端插入網路連線網卡端口。
-![pi_install4](https://github.com/etiennechu/images/blob/master/pi_install4.png)
+![pi_install11](https://github.com/etiennechu/images/blob/master/pi_install11.png)
 ### 步驟三、接上電源啟動
 主機會紅燈閃爍
 ![pi_install5](https://github.com/etiennechu/images/blob/master/pi_install5.png)
