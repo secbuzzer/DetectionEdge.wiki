@@ -14,7 +14,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 |1-3|Type-C充電器|1|USB Type-C 15.3W|
 
 ## ESM edge Lite 主機插孔說明
-![pi_install2](https://github.com/etiennechu/images/blob/master/pi_install2.png)
+![pi_install9](https://github.com/etiennechu/images/blob/master/pi_install9.png)
 |編號|品名|數量|備註說明|
 |----|---|---|-------|
 |1|USB Type-C 電源插孔|1|無數據傳輸|
