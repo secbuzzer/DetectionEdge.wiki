@@ -13,14 +13,16 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_<br>
 |2|USB 3.0 Gigabit Ethernet Adapter| 1||
 |3|USB Type-C充電器 15.3W|1||
 
-## ESM edge Lite 主機說明
+## ESM edge Lite 主機插孔說明
 ![pi_install2](https://github.com/etiennechu/images/blob/master/pi_install2.png)
-1. USB Type-C 電源插孔(無數據傳輸) 數量1
-2. Micro HDMI插孔 數量2
-3. 3.5mm 音源孔 數量1
-4. USB2.0 插孔 數量2
-5. USB3.0 插孔 數量2
-6. Gigabit Ethernet數量1
+|編號|品名|數量|備註說明|
+|----|---|---|-------|
+|1|USB Type-C 電源插孔(無數據傳輸) 數量1
+|2|Micro HDMI插孔|2||
+|3|3.5mm 音源孔|1||
+|4|USB2.0 插孔|2||
+|5|USB3.0 插孔|2||
+|6|Gigabit Ethernet|1||
 
 ## 安裝操作說明
 ### 步驟一、接上Mirror網卡
