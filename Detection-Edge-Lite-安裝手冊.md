@@ -36,7 +36,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_
 ### 步驟三、接上電源啟動  
 - 套件3(Type-C充電器)接上插座通電後接至主機孔位1(USB Type-C)
 - 檢查位於主機孔位1(USB Type-C)左側紅燈是否閃爍或常亮
-![pi_install5](https://github.com/etiennechu/images/blob/master/pi_install5.png)
+![pi_install13](https://github.com/etiennechu/images/blob/master/pi_install13.png)
 ### 步驟四、主機運行狀態確認
 - 確認套件2(Gigabit Ethernet Adapter)連接Mirror線路處是否有燈號頻繁閃爍
 - 確認主機孔位6(Gigabit Ethernet)連接一般網路連線是否有常亮燈號且不定期會閃爍
