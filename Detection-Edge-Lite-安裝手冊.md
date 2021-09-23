@@ -32,9 +32,8 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_
 ### 步驟二、網路線連接配置
 - 場域設定之Mirror線路連接至套件2(Gigabit Ethernet Adapter)
 - 場域一般網路連線線路(需有DHCP)連接至主機孔位6(Gigabit Ethernet)
-- _**場域一般網路連線線路需要有DHCP**_  
 ![pi_install11](https://github.com/etiennechu/images/blob/master/pi_install11.png)
-### 步驟三、接上電源啟動
+### 步驟三、接上電源啟動  
 - 套件3(Type-C充電器)接上插座通電後接至主機孔位1(USB Type-C)
 - 檢查位於主機孔位1(USB Type-C)左側紅燈是否閃爍或常亮
 ![pi_install5](https://github.com/etiennechu/images/blob/master/pi_install5.png)
@@ -42,8 +41,6 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_
 - 確認套件2(Gigabit Ethernet Adapter)連接Mirror線路處是否有燈號頻繁閃爍
 - 確認主機孔位6(Gigabit Ethernet)連接一般網路連線是否有常亮燈號且不定期會閃爍
 ![pi_install6](https://github.com/etiennechu/images/blob/master/pi_install6.png)
-- USB 3.0 Gigabit Ethernet Adapter
-![pi_install10](https://github.com/etiennechu/images/blob/master/pi_install10.png)
 ### 步驟五、SecBuzzer平台上確認資訊
 - 上訴步驟運行完畢等待約5分鐘後，即可登入 [**SecbuzzerESM**](https://esm.secbuzzer.co/) 平台，查看主機監控是否有正常資料讀取成功
 ![pi_install12](https://github.com/etiennechu/images/blob/master/pi_install12.png)
