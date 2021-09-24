@@ -40,7 +40,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_
 ### 步驟四、主機運行狀態確認
 - 確認套件2(Gigabit Ethernet Adapter)連接Mirror線路處是否有燈號頻繁閃爍
 - 確認主機孔位6(Gigabit Ethernet)連接一般網路連線是否有常亮燈號且不定期會閃爍
-![pi_install6](https://github.com/etiennechu/images/blob/master/pi_install6.png)
+![pi_install16](https://github.com/etiennechu/images/blob/master/pi_install16.png)
 ### 步驟五、SecBuzzer平台上確認資訊
 - 上訴步驟運行完畢等待約5分鐘後，即可登入 [**SecbuzzerESM**](https://esm.secbuzzer.co/) 平台，查看主機監控是否有正常資料讀取成功
 ![pi_install14](https://github.com/etiennechu/images/blob/master/pi_install14.png)
