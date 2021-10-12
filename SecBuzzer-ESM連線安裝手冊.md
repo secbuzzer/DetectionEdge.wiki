@@ -325,8 +325,11 @@ ESM在運行的階段，需要將告警上傳至雲端，或者進行程式、�
 1. https://github.com
 2. https://docker.com
 3. https://hub.docker.com
-4. https://api.esm.secbuzzer.co
 5. ntp.ubuntu.com:123/UDP (Network Time Protocol)
+6. host-monitor.secbuzzer.co 30051
+7. host-monitor.secbuzzer.ai 30051
+8. api.esm.secbuzzer.co 80 443
+9. api.hub.secbuzzer.co 80 443
 
 ### 2.8.3 網頁重新導向太多次
 
