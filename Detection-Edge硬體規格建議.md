@@ -1,4 +1,4 @@
-# ESM edge 系統硬體規格
+# Detection edge 系統硬體規格
 
 ## 標準版本主機硬體規格建議：
 
