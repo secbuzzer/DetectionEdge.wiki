@@ -192,7 +192,7 @@ HOME_NET=10.0.0.1,192.168.0.1/24,172.16.1.1/24
 
 ---
 
-### 2.5.4 Grafana
+### 2.5.4 Grafana (Stopped)
 
 Grafana visual dashboard has been built-in by ESM, the following setting parameters are used to set up an email box to send those notifications.  
 
@@ -247,7 +247,7 @@ Enter ESM and find `obtain API Key` to get API KEY on the menu in upper right co
 
 ### 2.5.6 Flow Scan & NMAP Scan
 
-- FLOWSCAN_SOURCEIP
+- FLOWSCAN_SOURCEIP (Stopped)
 
 By Network flow scanning, if it wants receive IP data, such as 70 network segments from IP: 192.168.70.24, it would save in 192.168.70.0/24.
 
