@@ -363,14 +363,12 @@ cat HISTORY.md # or more HISTORY.md
 
 ### 2.8.2 Set up firewall 
 
-If it's requested to upload those notifications to Cloud or update new rules of operation and detection in ESM monitoring environment, kindly allows those websites can be accessed ：(HTTS，Port is 443) 
+If it's requested to upload those notifications to Cloud or update new rules of operation and detection in ESM monitoring environment, kindly allows those websites can be accessed ：(HTTPS，Port is 443) 
 
-
-1. https://github.com
-2. https://docker.com
-3. https://hub.docker.com
-4. https://api.esm.secbuzzer.co
-5. ntp.ubuntu.com:123/UDP (Network Time Protocol)
+1. api.esm.secbuzzer.co port 80 and 443
+2. api.hub.secbuzzer.co port 80 and 443
+3. host-monitor.secbuzzer.co port 30051
+4. host-monitor.secbuzzer.ai port 30051
 
 ### 2.8.3 Refreshing pages too much times 
 
