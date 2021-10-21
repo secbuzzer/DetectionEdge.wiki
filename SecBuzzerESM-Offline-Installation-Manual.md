@@ -161,6 +161,7 @@ Fluentd is a location which can collect data, `recoomeded to remain default valu
 - FLUENTD_BUFFER_PATH
 
 Fluentd Buffer is a storage location, `recoomeded to remain default value`. 
+
 ---
 
 ### 2.5.3 Suricata
