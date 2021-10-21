@@ -245,9 +245,9 @@ Enter ESM and find `obtain API Key` to get API KEY on the menu in upper right co
 
 ---
 
-### 2.5.6 Flow Scan & NMAP Scan
+### 2.5.6 Flow Scan & NMAP Scan (Stopped)
 
-- FLOWSCAN_SOURCEIP (Stopped)
+- FLOWSCAN_SOURCEIP
 
 By Network flow scanning, if it wants receive IP data, such as 70 network segments from IP: 192.168.70.24, it would save in 192.168.70.0/24.
 
