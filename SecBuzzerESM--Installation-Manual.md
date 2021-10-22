@@ -38,7 +38,7 @@ Kindly follow bellow instructions for offline installation:(no require any inter
 Kindly download offline installation package and use a way that you used to save and transfer files like Linux SCP、FTP to Ubuntu OS. 
 
 
-- Offline installation package download link ：[SecBuzzerESM_v2.3.0](https://iiiorgtw-my.sharepoint.com/:u:/g/personal/etiennechu_iii_org_tw/ETl59eMkv2BJviBCaETzKH4B641w8e45o42C5Iw6PJT8YA?e=Lborom)
+- Offline installation package download link ：[SecBuzzerESM_v2.3](https://iiiorgtw-my.sharepoint.com/:u:/g/personal/etiennechu_iii_org_tw/EYEROQ-wPA9MrWxyEGBmSm8BTyAGjtOqRUxlzlPRxrzi1g?e=QFsT07)
 
 In the case of command scp:(refer the diagram bellow and adjust accordingly) 
 
