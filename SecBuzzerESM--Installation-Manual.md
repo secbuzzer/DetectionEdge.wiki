@@ -1,4 +1,4 @@
-# SecBuzzerESM Offline Installation Manual
+# SecBuzzerESM Installation Manual
 
 # 1. Hardware requirements
 
