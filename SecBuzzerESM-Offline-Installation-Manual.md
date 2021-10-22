@@ -309,7 +309,7 @@ source Offline_Install.sh
 ```bash
 /bin/bash MonitorAgent.sh
 ```
-![image/install_15.png](https://github.com/etiennechu/images/blob/master/Install_15.png)
+![image/install_15.png](https://github.com/etiennechu/images/blob/master/install_15.png)
 
 Please tell us the values of these fields in the screen
 
