@@ -289,6 +289,8 @@ The parameter which is used to define beta version from official version, only a
 
 ## 2.6 Set up SecBuzzerESM
 
+### 2.6.1 install SecBuzzerESM Detection edge
+
 After the configuration file set, the operation can be officially installed, kindly execute the following commands：
 
 
@@ -301,6 +303,21 @@ source Offline_Install.sh
 
 
 ![images/install_13_off.png](https://github.com/etiennechu/images/blob/master/install_13_off.png)
+
+### 2.6.2 Install MonitorAgent
+
+```bash
+/bin/bash MonitorAgent.sh
+```
+![image/install_15.png](https://github.com/etiennechu/images/blob/master/Install_15.png)
+
+Please tell us the values of these fields in the screen
+
+```bash
+Hostname=
+TLSPSKIdentity=
+TLSPSKKey=
+```
 
 ## 2.7 Active SecBuzzerESM
 
