@@ -10,7 +10,7 @@
 ## English version
 1. [Introduction of SecBuzzer ESM](https://github.com/secbuzzer/DetectionEdge/wiki/Introduction-of-SecBuzzer-ESM)
 2. [System Software Hardware Specifications](https://github.com/secbuzzer/DetectionEdge/wiki/System-Software-Hardware-Specifications)
-3. [SecBuzzerESM Offline Installation Manual](https://github.com/secbuzzer/DetectionEdge/wiki/SecBuzzerESM-Offline-Installation-Manual)
+3. [SecBuzzerESM Installation Manual](https://github.com/secbuzzer/DetectionEdge/wiki/SecBuzzerESM-Offline-Installation-Manual)
 4. [SecBuzzerESM Re installation Manual](https://github.com/secbuzzer/DetectionEdge/wiki/SecBuzzerESM-Re-installation-Manual)
 5. [DTM Extension Installation Instruction Manual](https://github.com/secbuzzer/DetectionEdge/wiki/DTM-Extension-Installation-Instruction-Manual)
 6. [Grafana notification set up](https://github.com/secbuzzer/DetectionEdge/wiki/Grafana-notification-set-up)
