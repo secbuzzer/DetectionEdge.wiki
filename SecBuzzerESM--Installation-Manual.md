@@ -311,7 +311,7 @@ source Offline_Install.sh
 ```
 ![image/install_15.png](https://github.com/etiennechu/images/blob/master/install_15.png)
 
-Please tell us the values of these fields in the screen
+kindly send us back the values of the red chart
 
 ```bash
 Hostname=
