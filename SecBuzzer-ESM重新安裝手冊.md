@@ -1,4 +1,4 @@
-# SecBuzzerESM 重新安裝手冊
+# SecBuzzerESM 解除安裝
 
 進入Ubuntu中，因安裝過程需使用 root 權限，請先進行帳號的切換
 
@@ -32,7 +32,7 @@ cp /opt/SecBuzzerESM/SecBuzzerESM.env /home/esm/
 ```bash
 rm -r /opt/SecBuzzerESM
 ```
-
+# SecBuzzerESM 重新安裝
 ## 6. 重新安裝...
 剩餘步驟可參考SecBuzzerESM 離線安裝手冊或是連線安裝手冊
 內容是一樣的
