@@ -6,7 +6,7 @@
 sudo su
 ```
 
-# 1. 關閉現行所有的docker container
+# 1. 關閉現行所有的docker container(請先行確認場域是否有除ESM外其它服務)
 ```bash
 docker kill $(docker ps -q)
 docker rm $(docker ps -a -q)
@@ -17,7 +17,7 @@ docker rm $(docker ps -a -q)
 docker rmi $(docker images -q)
 ```
 
-# 3. 將docker與docker-compose清掉
+# 3. 將docker與docker-compose清掉(選擇性清除)
 ```bash
 rm /usr/bin/docker*
 rm /usr/local/bin/docker-compose
