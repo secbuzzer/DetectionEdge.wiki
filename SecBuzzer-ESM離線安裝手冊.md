@@ -37,7 +37,7 @@ sudo apt-get install openssh-server
 
 請先下載離線安裝包，並使用自己習慣的傳輸工具將檔案傳輸至Ubuntu OS中，例如：Linux SCP指令、FTP軟體
 
-- 離線安裝包下載：[SecBuzzerESM_v2.3](https://iiiorgtw-my.sharepoint.com/:u:/g/personal/etiennechu_iii_org_tw/ETl59eMkv2BJviBCaETzKH4B641w8e45o42C5Iw6PJT8YA?e=Lborom)
+- 離線安裝包下載：[SecBuzzerESM_v2.3](https://iiiorgtw-my.sharepoint.com/:u:/g/personal/etiennechu_iii_org_tw/EeirBeUWeexMrIQouPgNlAMBzAl2uwyOwXHOesRSbt6-mg?e=j2dKIZ)
 
 在此以scp指令為例：(以下為示意圖，若檔案有版本號的話指令請自行調整)
 
@@ -179,7 +179,7 @@ HOME_NET=10.0.0.1,192.168.0.1/24,172.16.1.1/24
 
 ---
 
-### 2.5.4 Grafana
+### 2.5.4 Grafana (已停止)
 
 ESM已內建Grafana視覺化儀表板，以下設定參數為用來設置通知告警的信箱資訊。
 >註：目前尚未開通此功能，設置可先略過
@@ -226,7 +226,7 @@ SMTP 密碼
 
 ---
 
-### 2.5.6 Flow Scan & NMAP Scan
+### 2.5.6 Flow Scan & NMAP Scan (已停止)
 
 - FLOWSCAN_SOURCEIP
 
@@ -269,6 +269,21 @@ source Offline_Install.sh
 >註：可在指令前加一個 time 指令，自動計算安裝時間：`time source Offline_Install.sh`
 
 ![images/install_13_off.png](https://github.com/etiennechu/images/blob/master/install_13_off.png)
+
+### 2.6.2 Install MonitorAgent (Options)
+
+```bash
+/bin/bash MonitorAgent.sh
+```
+![image/install_15.png](https://github.com/etiennechu/images/blob/master/install_15.png)
+
+回報下面三個欄位資料,範例如上圖
+
+```bash
+Hostname=
+TLSPSKIdentity=
+TLSPSKKey=
+```
 
 ## 2.7 執行 SecBuzzerESM
 
@@ -331,11 +346,11 @@ cat HISTORY.md # 或 more HISTORY.md
 
 ESM在運行的階段，需要將告警上傳至雲端，或者進行程式、偵測規則的更新，因此，若在場域中有防火牆的防護，則需要開啟以下幾個網址，以利ESM正常的運作：(階為HTTS，所需之Port為443)
 
-1. https://github.com
-2. https://docker.com
-3. https://hub.docker.com
-4. https://api.esm.secbuzzer.co
-5. ntp.ubuntu.com:123/UDP (Network Time Protocol)
+1. api.esm.secbuzzer.co port 80 and 443
+2. api.hub.secbuzzer.co port 80 and 443
+3. api.esm.secbuzzer.ai poer 80 and 443
+4. host-monitor.secbuzzer.co port 30051
+5. host-monitor.secbuzzer.ai port 30051
 
 ### 2.8.3 網頁重新導向太多次
 
