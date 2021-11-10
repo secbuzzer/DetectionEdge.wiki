@@ -385,8 +385,9 @@ If it's requested to upload those notifications to Cloud or update new rules of 
 
 1. api.esm.secbuzzer.co port 80 and 443
 2. api.hub.secbuzzer.co port 80 and 443
-3. host-monitor.secbuzzer.co port 30051
-4. host-monitor.secbuzzer.ai port 30051
+3. api.esm.secbuzzer.ai poer 80 and 443
+4. host-monitor.secbuzzer.co port 30051
+5. host-monitor.secbuzzer.ai port 30051
 
 ### 2.8.3 Refreshing pages too much times 
 
