@@ -270,7 +270,7 @@ source Offline_Install.sh
 
 ![images/install_13_off.png](https://github.com/etiennechu/images/blob/master/install_13_off.png)
 
-### 2.6.2 Install MonitorAgent (Options)
+### 2.6.2 安裝 監控程式 (選擇性)
 
 ```bash
 /bin/bash MonitorAgent.sh
