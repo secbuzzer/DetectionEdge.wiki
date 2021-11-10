@@ -43,6 +43,8 @@ sudo apt-get install openssh-server
 
 ![images/install_10_off.png](https://github.com/etiennechu/images/blob/master/install_10_off.png)
 
+確定鏡像流量已有導入至ESM主機中，可透過vnstat及tcpdump檢測是否已有完成導入鏡像. 
+
 進入Ubuntu中，因安裝過程需使用 `root` 權限，請先進行帳號的切換
 
 ```bash
