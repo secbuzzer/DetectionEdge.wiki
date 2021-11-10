@@ -35,7 +35,7 @@ sudo apt-get install openssh-server
 
 ## 2.1 事前準備
 
-請先下載離線安裝包，並使用自己習慣的傳輸工具將檔案傳輸至Ubuntu OS中，例如：Linux SCP指令、FTP軟體
+1. 請先下載離線安裝包，並使用自己習慣的傳輸工具將檔案傳輸至Ubuntu OS中，例如：Linux SCP指令、FTP軟體
 
 - 離線安裝包下載：[SecBuzzerESM_v2.3](https://iiiorgtw-my.sharepoint.com/:u:/g/personal/etiennechu_iii_org_tw/EeirBeUWeexMrIQouPgNlAMBzAl2uwyOwXHOesRSbt6-mg?e=j2dKIZ)
 
@@ -43,9 +43,9 @@ sudo apt-get install openssh-server
 
 ![images/install_10_off.png](https://github.com/etiennechu/images/blob/master/install_10_off.png)
 
-確定鏡像流量已有導入至ESM主機中，可透過vnstat及tcpdump檢測是否已有完成導入鏡像. 
+2. 確定鏡像流量已有導入至ESM主機中，可透過vnstat及tcpdump檢測是否已有完成導入鏡像. 
 
-進入Ubuntu中，因安裝過程需使用 `root` 權限，請先進行帳號的切換
+3. 進入Ubuntu中，因安裝過程需使用 `root` 權限，請先進行帳號的切換
 
 ```bash
 sudo su
