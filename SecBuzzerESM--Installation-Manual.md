@@ -304,10 +304,10 @@ source Offline_Install.sh
 
 ![images/install_13_off.png](https://github.com/etiennechu/images/blob/master/install_13_off.png)
 
-### 2.6.2 Install MonitorAgent
+### 2.6.2 Install MonitorAgent (Options)
 
 ```bash
-/bin/bash MonitorAgent.sh (Options)
+/bin/bash MonitorAgent.sh
 ```
 ![image/install_15.png](https://github.com/etiennechu/images/blob/master/install_15.png)
 
