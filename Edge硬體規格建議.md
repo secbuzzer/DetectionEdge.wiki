@@ -10,7 +10,7 @@
 |2.    |Memory	|8GB LPDDR4 SDRAM|
 |3.    |Disk	|64GB|
 |4.    |網路卡	|1.Gigabit Ethernet(外網傳輸接收資料)<br>2.Pipe USB 3.0(流量導入接收)|
-|5.    |作業系統 ｜Ubuntu 20.04、Raspberry Pi OS(Buster)|
+|5.    |作業系統 |Ubuntu 20.04、Raspberry Pi OS(Buster)|
 
 ### 偵測流量小於1Gbps:
 同規格標準之上皆可			
