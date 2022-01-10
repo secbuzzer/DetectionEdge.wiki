@@ -28,7 +28,7 @@
 |項次.  |品項	|規格|
 |------|--------|---|
 |1.    |CPU	|INTEL XEON SILVER 4215*2|
-|2.    |Memory	|72GB (6x16GB) DDR4 UDIMM ECC|
+|2.    |Memory	|64GB (4x16GB) DDR4 UDIMM ECC|
 |3.    |Disk	|256GB 固態硬碟*2、2TB SAS 硬碟*2|
 |4.    |網路卡	|INTEL 1G 網路介面*1, INTEL 10G 網路介面*1 or 2|
 |5.    |作業系統 |Ubuntu 18.04、Ubuntu 20.04、CentOS 7、CentOS Stream|
