@@ -1,7 +1,7 @@
 # Detection Edge
 ## 中文版
 1. [Edge硬體規格建議](https://github.com/secbuzzer/DetectionEdge/wiki/Edge%E7%A1%AC%E9%AB%94%E8%A6%8F%E6%A0%BC%E5%BB%BA%E8%AD%B0)
-2. [Detection Edge離線安裝手冊](https://github.com/secbuzzer/DetectionEdge/wiki/SecBuzzer-ESM%E9%9B%A2%E7%B7%9A%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8A)
+2. [Detection Edge離線安裝手冊](https://github.com/secbuzzer/DetectionEdge/wiki/Detection-Edge離線安裝手冊)
 3. [Detection Edge重新安裝手冊](https://github.com/secbuzzer/DetectionEdge/wiki/SecBuzzer-ESM%E9%87%8D%E6%96%B0%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8A)
 4. [Detection Edge Lite 安裝手冊](https://github.com/secbuzzer/DetectionEdge/wiki/Detection-Edge-Lite-%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8A)
 5. [DTM擴充功能安裝教學手冊](https://github.com/secbuzzer/DetectionEdge/wiki/DTM%E6%93%B4%E5%85%85%E5%8A%9F%E8%83%BD%E5%AE%89%E8%A3%9D%E6%95%99%E5%AD%B8%E6%89%8B%E5%86%8A)
