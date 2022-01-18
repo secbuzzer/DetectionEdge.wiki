@@ -37,7 +37,7 @@ sudo apt-get install openssh-server
 
 1. 請先下載離線安裝包，並使用自己習慣的傳輸工具將檔案傳輸至Ubuntu OS中，例如：Linux SCP指令、FTP軟體
 
-- 離線安裝包下載：[SecBuzzerESM_v2.3](https://secbuzzerai-my.sharepoint.com/:u:/g/personal/etienne33_cyfoundry_com/EboHD-leYLRAsmpjmbvExZcBYz4e6fv_SAWQi5Z0IM32YQ?e=sMjz4a)
+- 離線安裝包下載：[SecBuzzerESM_v2.3](https://secbuzzerai-my.sharepoint.com/:u:/g/personal/etienne33_cyfoundry_com/EYAtI4IIg_RKvwvB46DYQnABlKnWqPSfm5obDV5xlIL4BA?e=CENLZ9)
 
 在此以scp指令為例：(以下為示意圖，若檔案有版本號的話指令請自行調整)
 
