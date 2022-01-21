@@ -44,4 +44,4 @@
 |4.    |網路卡	|INTEL 1G 網路介面*1, INTEL 10G 網路介面*2|
 |5.    |作業系統 |Ubuntu 18.04、Ubuntu 20.04、CentOS 7、CentOS Stream|
 
-對硬體規格上有任何問題歡迎聯絡SecBuzzer團隊(姵廷 emilychen@cyfoundry.com)
+對硬體規格上有任何問題歡迎聯絡SecBuzzer團隊(客服信箱：support@cyfoundry.com)
