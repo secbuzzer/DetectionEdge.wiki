@@ -1,0 +1,1 @@
+對硬體規格上有任何問題歡迎聯絡SecBuzzer團隊(客服信箱：support@cyfoundry.com)
