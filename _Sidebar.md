@@ -1,7 +1,7 @@
 # Documents
 ## 中文版
 1. [DetectionEdge 硬體規格建議](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-硬體規格建議)
-2. [DetectionEdge 操作手冊](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-操作手冊)
+2. [DetectionEdge 操作說明手冊](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-操作說明手冊)
 4. [DetectionEdge 輕量化安裝手冊](https://github.com/secbuzzer/DetectionEdge/wiki/Detection-Edge-Lite-%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8A)
 
 ***
