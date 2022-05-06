@@ -7,7 +7,7 @@
 
 ***
 
-## 英文版
+## English Version
 1. [Introduction of SecBuzzer ESM](https://github.com/secbuzzer/DetectionEdge/wiki/Introduction-of-SecBuzzer-ESM)
 2. [System Software Hardware Specifications](https://github.com/secbuzzer/DetectionEdge/wiki/System-Software-Hardware-Specifications)
 3. [SecBuzzerESM Installation Manual](https://github.com/secbuzzer/DetectionEdge/wiki/SecBuzzerESM--Installation-Manual)
