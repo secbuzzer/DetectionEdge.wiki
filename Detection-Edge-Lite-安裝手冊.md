@@ -10,7 +10,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_
 ![pi_install1](https://github.com/etiennechu/images/blob/master/pi_install1.png)
 |編號|名稱|數量|備註|
 |----|---|---|-------|
-|套件1|Detection Edge Lite主機|1| 詳細規格可參照[DetectionEdge 硬體規格建議](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-硬體規格建議)中之輕量化版本|
+|套件1|Detection Edge Lite主機|1| 詳細規格可參照[DetectionEdge 硬體規格建議](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-硬體規格建議#輕量開發測試主機硬體規格建議測試中)中之輕量化版本|
 |套件2|Gigabit Ethernet Adapter| 1|規格USB 3.0 Type-A|
 |套件3|Type-C充電器|1|USB Type-C 15.3W|
 
