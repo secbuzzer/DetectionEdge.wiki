@@ -19,7 +19,7 @@
 |------|--------|---|
 |1.    |CPU	|4 core|
 |2.    |Memory	|16GB|
-|3.    |Disk	|11TB SAS|
+|3.    |Disk	|1TB SAS|
 |4.    |網路介面	|1G*2|
 
 ## 500Mbps-1Gbps
