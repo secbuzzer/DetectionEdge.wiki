@@ -42,7 +42,7 @@
 |1.    |CPU	|16 core|
 |2.    |Memory	|64 GB|
 |3.    |Disk	|4 TB|
-|4.    |網路介面	|1G*1,10G*1 or 2|
+|4.    |網路介面	|1G\*1,10G\*1 or 2|
 
 ## 5Gbps-10Gbps
 
