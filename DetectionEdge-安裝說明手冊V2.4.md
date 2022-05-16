@@ -265,9 +265,9 @@ docker ps -a
 
 ![docker_status.png](https://github.com/etiennechu/edge-img/blob/master/detectionEdgev241/docker_status.png)
 
-## 8. 錯誤排除：
+## 8. 完成安裝：
 
-(待補)
+請聯絡SecBuzzer團隊(客服信箱：support@cyfoundry.com)告知單位並訴說已安裝完成，團隊會進行端點主機開放，即可於雲端檢視。
 
 
 
