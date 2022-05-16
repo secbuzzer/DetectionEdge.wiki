@@ -9,7 +9,7 @@
 
 - [V2.4](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-%E5%AE%89%E8%A3%9D%E8%AA%AA%E6%98%8E%E6%89%8B%E5%86%8AV2.4)
 - [V2.3](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-%E5%AE%89%E8%A3%9D%E8%AA%AA%E6%98%8E%E6%89%8B%E5%86%8AV2.3)
-- [lite(https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-Lite-%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8A) 
+- [lite](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-Lite-%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8A) 
 
 ## 解除安裝
 
