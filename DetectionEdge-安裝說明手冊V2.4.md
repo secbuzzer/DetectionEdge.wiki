@@ -96,7 +96,7 @@ sudo su
 
 ## 2. 解壓縮安裝包：
 
-將[DetectionEdge](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-%E5%AE%89%E8%A3%9D%E8%AA%AA%E6%98%8E%E6%89%8B%E5%86%8AV2.4/_edit#3-%E4%B8%8B%E8%BC%89%E5%AE%89%E8%A3%9D%E5%8C%85)安裝包於主機中進行解壓縮，指令如下：
+將[DetectionEdge](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-%E5%AE%89%E8%A3%9D%E8%AA%AA%E6%98%8E%E6%89%8B%E5%86%8AV2.4#3-%E4%B8%8B%E8%BC%89%E5%AE%89%E8%A3%9D%E5%8C%85)安裝包於主機中進行解壓縮，指令如下：
 
 ```bash
 tar Jxvf DetectionEdgeVX.X.X.tar.xz (X.X.X代表版本號)
