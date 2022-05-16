@@ -1,11 +1,11 @@
-# Detection Edge Lite佈署說明
+# DetectionEdge Lite佈署說明
 ## 注意事項
 1. 需先完成 [**SecBuzzer**](https://esm.secbuzzer.co/) 平台註冊，並記錄下平台上顯示的 **API_KEY** 以及 **單位代碼**。  
 2. 由於SecBuzzer是以非侵入式的監控網路上的行為，因此需確認預部署場域環境之網通設備是否擁有Port Mirroring功能，可詢問該設備的負責廠商或至網路上用設備型號查詢使用手冊確認。  
-3. Detection Edge Lite會透過SecBuzzer平台進行分析、監控、規則部署與更新處理，因此需要一條額外可提供網際網路傳輸之線路。
+3. DetectionEdge Lite會透過SecBuzzer平台進行分析、監控、規則部署與更新處理，因此需要一條額外可提供網際網路傳輸之線路。
 4. 如對操作、架構、運作、建議上有任何問題歡迎聯絡SecBuzzer團隊(信箱:support@cyfoundry.com)。  
 
-## Detection Edge Lite套件說明
+## DetectionEdge Lite套件說明
 _**務必確認收到的組件，是否有任何缺失及遺漏**_  
 ![pi_install1](https://github.com/etiennechu/images/blob/master/pi_install1.png)
 |編號|名稱|數量|備註|
@@ -14,7 +14,7 @@ _**務必確認收到的組件，是否有任何缺失及遺漏**_
 |套件2|Gigabit Ethernet Adapter| 1|規格USB 3.0 Type-A|
 |套件3|Type-C充電器|1|USB Type-C 15.3W|
 
-## Detection Edge Lite主機說明
+## DetectionEdge Lite主機說明
 ![pi_install9](https://github.com/etiennechu/images/blob/master/pi_install9.png)
 | 編號 | 名稱                | 數量 | 備註                  |
 | ---- | ------------------- | ---- | --------------------- |
