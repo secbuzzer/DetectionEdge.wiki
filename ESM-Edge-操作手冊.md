@@ -15,3 +15,9 @@
 
 - [V2.4](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-%E8%A7%A3%E9%99%A4%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8AV2.4)
 - [V2.3](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-%E8%A7%A3%E9%99%A4%E5%AE%89%E8%A3%9D%E6%89%8B%E5%86%8AV2.3)
+
+# IPPX
+
+## 參照資料
+
+- [硬體規格]()
