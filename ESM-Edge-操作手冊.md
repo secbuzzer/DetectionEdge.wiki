@@ -20,4 +20,4 @@
 
 ## 參照資料
 
-- [硬體規格]()
+- [硬體規格](https://github.com/secbuzzer/DetectionEdge/wiki/IPPX-硬體規格建議)
