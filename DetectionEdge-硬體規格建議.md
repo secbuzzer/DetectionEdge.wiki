@@ -8,7 +8,7 @@
 |------|--------|---|
 |1.    |CPU	|Intel(R)Core(TM) i5-5200U CPU @ 2.20GHZ|
 |2.    |Memory	|8GB LPDDR4|
-|3.    |Disk	|128GB 固態硬碟、500TB SAS 硬碟|
+|3.    |Disk	|128GB 固態硬碟、500GB SAS 硬碟|
 |4.    |網路卡	|INTEL 1G 網路介面*2|
 
 ## 100-500Mbps	
