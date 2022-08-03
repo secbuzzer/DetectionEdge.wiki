@@ -152,7 +152,7 @@ cd /opt/detetionEdge/ && ls -l
 
 - DET_IF_NAME
 
-填寫欲監控的網卡名稱，如有多張網卡以逗號區隔，例：eth0,eth1。
+填寫欲監控的網卡名稱，如有多張網卡以逗號區隔，請勿與雲端溝通為相同網卡，例：eth0,eth1。
 
 - DET_HOME_NET
 
