@@ -24,7 +24,7 @@ sudo timedatectl set-timezone Asia/Taipei
 
 至連結下載DetectionEdge安裝包，並使用慣用的傳輸工具將檔案傳輸至Ubuntu OS當中，例如：Linux SCP指令、FTP軟體。
 
-- 安裝包下載連結: [DetectionEdge](https://secbuzzerai-my.sharepoint.com/:u:/g/personal/etienne33_cyfoundry_com/ERlEahj0u6dFoKkzDNg6IGMBP5CX53jFQmrIZ41dMczyqA?e=EesUw0)
+- 安裝包下載連結: [DetectionEdge](https://secbuzzerai-my.sharepoint.com/:u:/g/personal/etienne33_cyfoundry_com/EYJTjJ0uwkZNuL3Rn2sRJMwBKzs0oRv1MvzP5D-SUco7yA?e=I0gNgs)
 
 此處以scp指令作為範例：(為示意圖，若檔案有版本號請再自行調整指令。)
 
