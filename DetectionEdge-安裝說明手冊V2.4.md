@@ -26,6 +26,8 @@ sudo timedatectl set-timezone Asia/Taipei
 
 - 安裝包下載連結: [DetectionEdge](https://secbuzzerai-my.sharepoint.com/:u:/g/personal/etienne33_cyfoundry_com/EfKegi2dEeRJr-_AAaAgy0ABqEn88huHsRqYgDZA8FiFMg?e=C0hh0J)
 
+- 安裝包雜湊值：8f1a5573c455a9331ada495791bb0dcf4b0e2832
+
 此處以scp指令作為範例：(為示意圖，若檔案有版本號請再自行調整指令。)
 
 ![scp_file.png](https://github.com/etiennechu/edge-img/blob/master/detectionEdgev241/scp_file.png)
