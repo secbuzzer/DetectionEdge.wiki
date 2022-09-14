@@ -22,4 +22,4 @@
 
 ## 額外功能說明
 
-- [資料初始化]()  
+- [資料初始化(2.4版後)](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge資料初始化v2.4)  
