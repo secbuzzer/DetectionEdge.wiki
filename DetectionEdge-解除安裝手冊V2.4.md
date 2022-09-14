@@ -57,3 +57,5 @@ docker images
 ```
 ![docker_img.png](https://github.com/etiennechu/edge-img/blob/master/detectionEdgev241/docker_img.png)
 
+若無需端點日誌備份(事件日誌已會於雲端進行備份)，刪除detectionEdge目錄後即可。
+
