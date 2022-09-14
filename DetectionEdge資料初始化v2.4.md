@@ -1,4 +1,4 @@
-# 解除安裝說明
+# 資料初始化
 
 ## 1. 切換管理者控制權限
 
@@ -38,3 +38,20 @@ cd /opt/detectionEdge/script/
 ```
 
 ![script_folder.png](https://github.com/etiennechu/edge-img/raw/master/detectionEdgev241/script_folder.png)
+
+## 5. 執行clean_data.sh腳本
+
+```bash
+./clean_data.sh
+```
+
+![clean_data](https://github.com/etiennechu/edge-img/blob/master/detectionEdgev241/clean_data.png)
+
+## 6.運行服務(回上層目錄)
+
+```bash
+./control_edge.sh -u
+```
+
+![container_up](https://github.com/etiennechu/edge-img/raw/master/detectionEdgev241/container_up.png)
+
