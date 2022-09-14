@@ -19,3 +19,7 @@
 ## 重新安裝
 
 - [V2.4](https://github.com/secbuzzer/DetectionEdge/wiki/DetectionEdge-重新安裝手冊V2.4)
+
+## 額外功能說明
+
+- [資料初始化]()  
